@@ -1,0 +1,3 @@
+ALTER SESSION SET CONTAINER = FREEPDB1;
+INSERT INTO demo.etudiants VALUES (2, 'Apres niveau 0');
+COMMIT;
